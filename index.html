@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Trabajo practico integrador css</title>
+    <link rel="shortcut icon" href="img/hk.ico" />
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="header__logo">
+                <a href="#top" class="site-header__logo" aria-label="Inicio"></a>
+                <span class="site-header__mark" aria-hidden="true">M</span>
+                <span class="header__title">MiTienda</span> </a>
+            </div>
+            <li>
+                <ul><a href="#Novedades">Novedades</a></ul>
+                <ul><a href="#Ofertas">Ofertas</a></ul>
+                <ul><a href="#Contacto">Contacto</a></ul>
+            </li>
+            <button class="header__btn">
+                <img src="img/icono-hamburguesa.svg" alt="">
+            </button>
+        </nav>
+    </header>
+    <main>
+        <div class="cards">
+            <section class="cards__grid">
+                <article class="card">
+                    <h1>1) Sistema de botones</h1>
+                    <div class="btn-group">
+                        <button class="btn btn--primary">Primario</button>
+                        <button class="btn btn--secondary">Secundario</button>
+                        <button class="btn btn--outline">Outline</button>
+                        <button class="btn btn--danger">Peligro</button>
+                        <button class="btn btn--primary">
+                            <img src="img/icono-lupa.svg">Con ícono
+                        </button>
+                        <button class="btn" disabled>Deshabilitado</button>
+                </article>
+                <section class="card product">
+                    <h1>2) Tarjeta de Producto</h1>
+                    <article class="product-card">
+                        <span class="product-card__badge">Nuevo</span>
+                        <img src="img/zapatillas.webp" alt="Zapatillas Nike" class="product-card__media">
+                        
+                        <div class="product-card__info">
+                            <h2>Zapatillas Runner Pro</h2>
+                            <p>Amortiguación ligera, malla respirable y suela antideslizante. Perfectas para entrenar todos los días.</p>
+                            <span class="product-card__price">$ 24.999</span>
+                            <span class="product-card__old-price">$ 29.999</span><br>
+                            <div class="btn-group">
+                                <button class="btn btn--primary">Comprar ahora</button>
+                                <button class="btn btn--outline">
+                                    <img src="img/icono-anadir.svg" alt="icono-añadir"> Añadir
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+            </section>
+        </div>
+        <div class="conteiner">
+            <section class="card extra" id="Novedades">
+                <h2>Novedades</h2>
+                <p class="code-note">Sección de relleno para probar el menú.</p>
+            </section>
+            <section class="card extra" id="Ofertas">
+                <h2>Ofertas</h2>
+                <p class="code-note">Otra sección de relleno.</p>
+            </section>
+            <section class="card extra" id="Contacto">
+                <h2>Contacto</h2>
+                <p class="code-note">Más contenido de ejemplo.</p>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
